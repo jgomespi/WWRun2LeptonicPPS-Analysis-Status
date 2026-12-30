@@ -4,7 +4,7 @@
 
 **30 December 2026 · Phase 5 of 7 in progress · Blinded analysis**
 
-The team has completed the 2018 blinded validation. Work on 2017 has moved from processing and normalization to validation of the statistical model. The next steps are to finish the 2017 checks, test the combination with 2018 and validate 2016 before combining all periods. The observed signal region remains closed.
+The 2018 blinded model is the reference for comparison. The team is checking the 2017 statistical model, signal provenance and how detector uncertainties propagate through the kinematic fit. The next steps are to finish the 2017 checks, test the combination with 2018 and validate 2016 before combining all periods. The observed signal region remains closed.
 
 | Phase | Status | What this stage delivers |
 |---|---|---|
@@ -66,6 +66,14 @@ Leia a [introdução ao Combine](https://cms-analysis.github.io/HiggsAnalysis-Co
 Use o roteiro privado para testar o ambiente e reproduzir uma figura de controle a partir de histogramas já verificados. Use apenas simulações de sinal produzidas centralmente pelo CMS. Se a origem de um arquivo for incerta, pare e peça a referência ao responsável.
 
 Registre no caderno interno a pergunta física, a versão do código, a origem dos histogramas, o comando, a figura e o que concluiu. Compare o conteúdo de um bin e a soma dos bins com a referência. Se algo divergir, preserve as duas versões. Um teste de software bem-sucedido não basta para aprovar uma conclusão de física.
+
+### Como testar uma incerteza no ajuste
+
+O ajuste cinemático estima grandezas que não medimos diretamente, como os momentos dos neutrinos. O ajuste estatístico usa distribuições de muitos eventos para testar uma hipótese de sinal. São etapas diferentes.
+
+Para entender uma variação sistemática, imagine que você mudou apenas a incerteza da medida de um próton. Repita o cálculo com o mesmo evento e as mesmas condições iniciais. Verifique quais entradas mudaram. Outras grandezas podem mudar **como consequência** do novo ajuste. Se outra entrada mudou antes do cálculo, investigue isso primeiro.
+
+No exercício com o orientador, faça uma tabela com a entrada que você variou, o que manteve fixo e o efeito sobre o resultado. Comece com eventos de teste. Os sinais usados na análise precisam ter origem central CMS demonstrada.
 
 <a id="oito-semanas"></a>
 
